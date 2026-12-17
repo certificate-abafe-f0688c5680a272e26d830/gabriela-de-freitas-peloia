@@ -242,6 +242,10 @@ list-style: none;
     border-radius: 999px;
 }
 
+section[aria-label="Documento"] {
+    text-align: center;
+}
+
 /* 5. Container com perspectiva 3D */
 section[aria-label="Cartão Digital"] {
     perspective: 1000px;
@@ -301,11 +305,18 @@ section[aria-label="Cartão Digital"] {
     margin-bottom: 0.25rem;
 }
 
+.card-header strong {
+    letter-spacing: -0.02em;
+}
+
+.card-year {
+    letter-spacing: 0.04em;
+}
+
 .card-header strong,
 .card-year {
     font-weight: 800;
     color: var(--brand-primary);
-    letter-spacing: 0.04em;
     line-height: 1;
 }
 

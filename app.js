@@ -6,14 +6,15 @@ const memberData = {
     registration: 'PL-2026-084',
     enrollDay: 26,
     enrollMonth: 3,
-    category: 'Biomedicina',
+    category: 'Graduação em Biomedicina',
     categoryShort: 'Biomedicina',
     institution: 'UNIFIA - Centro Universitário Amparense',
     orgName: 'UNIFIA CENTRO UNIVERSITÁRIO AMPARENSE',
     cpf: '349.709.418-82',
     birthDate: '26/06/1986',
     issuer: 'ABAFE',
-    verifyCode: 'D9C317F2'
+    verifyCode: 'D9C317F2',
+    phoneEmergency: '(31) 99327-1889'
 };
 
 // Preenche automaticamente todos os elementos que possuem data-field

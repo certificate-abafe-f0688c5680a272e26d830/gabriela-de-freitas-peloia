@@ -7,14 +7,14 @@
     <title>CIE - Carteira de Identificação Estudantil</title>
     <link rel="manifest" href="./manifest.json">
     <meta name="theme-color" content="#0f5c5c">
-    <link rel="apple-touch-icon" href="./icon-192.png">    
+    <link rel="apple-touch-icon" href="./icon-192.png">
     <link rel="stylesheet" href="./style.css">
     <script src="./app.js" defer></script>
 </head>
 
 <body>
     <header>
-        <h1>Olá, <span data-field="nickname">Nome do Estudante</span>!</h1>
+        <h1>Olá, <span data-field="nickname">Apelido do(a) Estudante(a)</span>!</h1>
         <p>Sua carteirinha estudantil</p>
     </header>
     <main>
@@ -33,13 +33,13 @@
 
                                 <span class="card-profile">
                                     <span class="card-photo">
-                                        <img src="./foto.webp" alt="Foto do Corredor">
+                                        <img src="./foto.webp" alt="Foto do(a) Aluno(a)">
                                     </span>
 
                                     <span class="card-details">
                                         <span>CPF/CIN: <span data-field="cpf">Número do CPF</span></span>
-                                        <span>Nasc: <span data-field="birthDate">31/12/1900</span></span>
-                                        <span>GRADUAÇÃO: <span data-field="category">Título da Formação</span></span>
+                                        <span>Nascimento: <span data-field="birthDate">31/12/1900</span></span>
+                                        <span>Formação: <span data-field="category">Título da Formação</span></span>
                                         <strong data-field="orgName" class="card-org">NOME DA INSTITUIÇÃO</strong>
                                     </span>
                                 </span>
@@ -59,10 +59,12 @@
                     </span>
 
                     <span class="card-face card-back">
-                        <strong>Lei Federal nº.12.933/2013, também conhecida como Lei Meia-Entrada, garante o benefício do pagamento do pagamento de Meia Entrada para estudantes.</strong>
-                        <span>CONCEDE MEIA ENTRADA (50% DE DESCONTO) EM TEATRO, CINEMA, ESTADIOS, SHOWS EM GERAL E ETC.</span>
-                        <span data-field="phoneEmergency">SAC: (31) 99327-1889</span>
-                        <span data-field="verifyCode">Código de verificação: #PL-8492</span>
+                        <strong>Lei Federal nº.12.933/2013, também conhecida como Lei da Meia-Entrada, garante o
+                            benefício do pagamento de Meia Entrada para estudantes.</strong>
+                        <span>CONCEDE MEIA ENTRADA (50% DE DESCONTO) EM TEATRO, CINEMA, ESTADIOS, SHOWS EM GERAL E
+                            ETC.</span>
+                        <span>SAC: <span data-field="phoneEmergency">(00) 00000-0000</span></span>
+                        <span>CÓD. USO / CIE: <span data-field="verifyCode">A9A999A9</span></span>
                     </span>
                 </button>
                 <p class="card-hint">Toque na carteirinha para exibir o lado oposto.</p>
@@ -90,8 +92,8 @@
 
                         <div class="history-card-body">
                             <span>Modelo: Digital</span>
-                            <span data-field="orgName">CLUBE FICTÍCIO DE CORRIDA BRASILEIRO</span>
-                            <span data-field="category">Categoria: 10 km • Pace: 6:15</span>
+                            <span data-field="orgName">Nome da Organização</span>
+                            <span data-field="category">Título da Formação</span>
                         </div>
 
                         <span class="active-pill">Inscrição Ativa</span>
@@ -106,8 +108,8 @@
 
                         <div class="history-card-body">
                             <span>Modelo: Digital</span>
-                            <span data-field="orgName">CLUBE FICTÍCIO DE CORRIDA BRASILEIRO</span>
-                            <span data-field="category">Categoria: 10 km • Pace: 6:15</span>
+                            <span data-field="orgName">Nome da Organização</span>
+                            <span data-field="category">Título da Formação</span>
                         </div>
                     </li>
 
@@ -120,8 +122,8 @@
 
                         <div class="history-card-body">
                             <span>Modelo: Digital</span>
-                            <span data-field="orgName">CLUBE FICTÍCIO DE CORRIDA BRASILEIRO</span>
-                            <span data-field="category">Categoria: 10 km • Pace: 6:15</span>
+                            <span data-field="orgName">Nome da Organização</span>
+                            <span data-field="category">Título da Formação</span>
                         </div>
                     </li>
                 </ul>
@@ -130,7 +132,7 @@
     </main>
     <nav aria-label="Menu Principal">
         <button class="is-active" type="button" data-target="view-inicio">Início</button>
-        <button type="button" data-target="view-historico">Histórico</button>
+        <button type="button" data-target="view-historico">Carteiras</button>
     </nav>
 </body>
 
